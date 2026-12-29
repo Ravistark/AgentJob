@@ -1,0 +1,15 @@
+node_modules/
+data/profile.json
+data/applications.json
+data/tracksheet.csv
+data/prep-plan.json
+data/interview-reports.json
+data/criteria.json
+data/companies.json
+
+# Local secrets, logs, generated outputs, OS files
+data/.env
+data/logs/
+data/sheets/
+data/.DS_Store
+.DS_Store

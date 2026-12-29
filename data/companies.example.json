@@ -1,0 +1,14 @@
+{
+  "greenhouse": ["stripe", "airbnb"],
+  "lever": ["netflix"],
+  "ashby": ["ramp"],
+  "workable": [],
+  "smartrecruiters": [],
+  "remoteok": true,
+  "remotive": true,
+  "arbeitnow": true,
+  "himalayas": true,
+  "jobicy": true,
+  "workingnomads": true,
+  "jsearchQueries": ["react developer India"]
+}

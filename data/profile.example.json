@@ -1,0 +1,8 @@
+{
+  "firstName": "Ravi",
+  "lastName": "Kumar",
+  "email": "you@example.com",
+  "phone": "+91-0000000000",
+  "resumePath": "/absolute/path/to/resume.pdf",
+  "answers": {}
+}

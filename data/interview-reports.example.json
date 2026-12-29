@@ -1,0 +1,8 @@
+[
+  {
+    "company": "example-co",
+    "date": "2025-06",
+    "source": "manually exported from LeetCode Discuss",
+    "topics": ["Two pointers", "Sliding window", "Dijkstra", "System design: rate limiter", "SQL joins"]
+  }
+]
